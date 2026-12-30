@@ -1,0 +1,6 @@
+{
+  "name": "Shubham Cake House",
+  "description": "Bakery, full dine-in food restaurant, and event catering supplier in Chirki, Giridih, Jharkhand 825108. Custom cakes, fresh Indian meals, and bulk event catering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
